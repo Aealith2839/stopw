@@ -9,20 +9,20 @@ command: stopw
 separate-locales: false
 
 finish-args:
-  # Affichage Wayland et repli X11.
+  # Wayland display and X11 fallback.
   - --share=ipc
   - --socket=wayland
   - --socket=fallback-x11
   - --device=dri
 
-  # Lecture audio, notamment via la compatibilité PulseAudio de PipeWire.
+  # Audio playback via PulseAudio compatibility.
   - --socket=pulseaudio
 
-  # Actions système sur le bus D-Bus système.
+  # System actions through the system D-Bus.
   - --system-talk-name=org.freedesktop.login1
   - --system-talk-name=org.freedesktop.ConsoleKit
 
-  # Accès aux fichiers audio personnalisés du répertoire personnel.
+  # Access to custom audio files in the home directory.
   - --filesystem=home
 
 modules:
