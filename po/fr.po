@@ -158,3 +158,9 @@ msgid ""
 msgstr ""
 "Impossible d’exécuter l’action système. Consultez la console pour plus "
 "de détails."
+
+msgid "A compact timer for GNOME"
+msgstr "Un minuteur compact pour GNOME"
+
+msgid "Report a Problem"
+msgstr "Signaler un problème"

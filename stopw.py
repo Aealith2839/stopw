@@ -1122,7 +1122,14 @@ class StopwWindow(Adw.ApplicationWindow):
             developer_name='Eric B.',
         )
         dialog.set_resizable(False)
-        dialog.set_comments(_('A compact timer for GNOME'))
+        dialog.set_size_request(360, 400)
+        # The trailing newlines space the links away from the text.
+        dialog.set_comments(_('A compact timer for GNOME') + '\n' * 8)
+        dialog.set_website('https://github.com/Aealith2839/stopw')
+        dialog.add_link(
+            _('Report a Problem'),
+            'https://github.com/Aealith2839/stopw/issues',
+        )
         dialog.present()
 
     # Time input: entered digits are converted back into the total
@@ -1930,8 +1937,8 @@ class StopwWindow(Adw.ApplicationWindow):
         self.deadline = time.monotonic() + self.remaining
         self.install_tick()
         self.refresh()
-        
-        
+
+
     def execute(self, action):
         if self.closed:
             return
@@ -2076,7 +2083,7 @@ class StopwWindow(Adw.ApplicationWindow):
         self.lock_check_serial += 1
         if self.bus is not None and self.lock_subscription is not None:
             self.bus.signal_unsubscribe(self.lock_subscription)
-            self.lock_subscription = None    
+            self.lock_subscription = None
         if self.bus is not None and self.sleep_subscription is not None:
             self.bus.signal_unsubscribe(self.sleep_subscription)
             self.sleep_subscription = None
