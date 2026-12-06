@@ -23,7 +23,14 @@
     <control>keyboard</control>
     <control>pointing</control>
   </recommends>
-  <releases>
+   <releases>
+   <release version="0.1.2" date="2026-12-06">
+      <description>
+        <p>Completed and refreshed the French translation.</p>
+        <p>Updated user-facing error and status messages.</p>
+        <p>Verified Flatpak shutdown, restart, suspend, notification sounds and custom commands.</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-11-12">
       <description>
         <p>Initial release.</p>
