@@ -18,3 +18,9 @@ po/*/LC_MESSAGES/
 
 # Flatpak release bundles
 dist/
+
+repo/
+*.flatpak
+
+repo/
+*.flatpak
