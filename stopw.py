@@ -1118,7 +1118,7 @@ class StopwWindow(Adw.ApplicationWindow):
             modal=True,
             application_name=APP_NAME,
             application_icon=APP_ID,
-            version='0.1.2',
+            version='0.1.3',
             developer_name='Eric B.',
         )
         dialog.set_resizable(False)
